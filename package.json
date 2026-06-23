@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/li-code/toxin#readme",
   "devDependencies": {
-    "@babel/core": "7.8.3",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.8.3",
     "autoprefixer": "9.7.4",
     "babel-preset-minify": "0.5.1",
